@@ -1,0 +1,11 @@
+nrc_anger
+nrc_anticipation
+nrc_trust
+nrc_surprise
+left_eye_ratio
+right_eye_ratio
+df_disgust
+df_fear
+df_happy
+df_surprise
+df_neutral
